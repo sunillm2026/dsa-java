@@ -12,7 +12,7 @@ public class Day45_P2_Find_the_first_non_repeating_Character {
             char ch = str.charAt(i);
             map.put(ch,map.getOrDefault(ch,0) + 1);
         }
-        for(int j=0;j<map.size();j++) {
+        for(int j=0;j<str.length();j++) {
         	char ch = str.charAt(j);
         	if(map.get(ch) == 1) {
         		System.out.println(ch);

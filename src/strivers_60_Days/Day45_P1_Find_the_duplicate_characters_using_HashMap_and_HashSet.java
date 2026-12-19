@@ -20,7 +20,7 @@ public class Day45_P1_Find_the_duplicate_characters_using_HashMap_and_HashSet {
                 System.out.println(ch + "--" + map.get(ch));
             }
         }
-        sc.close();
+        sc.close();;
 	}
 
 }
