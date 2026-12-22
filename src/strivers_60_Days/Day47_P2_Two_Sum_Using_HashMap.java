@@ -4,8 +4,8 @@ import java.util.Arrays;
 public class Day47_P2_Two_Sum_Using_HashMap {
 
 	public static void main(String[] args) {
-		int[] arr = {2, 7, 11, 15};
-        int target = 9;
+		int[] arr = {3,3};
+        int target = 6;
         int[] result = twoSum(arr, target);
         System.out.println(Arrays.toString(result));
     }
