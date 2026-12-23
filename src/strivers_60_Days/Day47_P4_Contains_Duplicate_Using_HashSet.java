@@ -10,7 +10,7 @@ public class Day47_P4_Contains_Duplicate_Using_HashSet {
     static boolean containsDuplicate(int[] arr) {
         HashSet<Integer> set = new HashSet<>();
         for(int i=0;i<arr.length;i++) {
-            if(set.add(arr[i]) == false) {
+            if(!set.add(arr[i])) {
                 return true;
             }
         }
